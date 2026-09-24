@@ -1,0 +1,20 @@
+server:
+  port: 8088
+
+spring:
+  application:
+    name: notification-service
+
+brevo:
+  api:
+    url: ${BREVO_API_URL:https://api.brevo.com/v3/smtp/email}
+    key: ${BREVO_API_KEY:apikeyTest}
+  from:
+    email: ${BREVO_FROM_EMAIL:cramirez@hmbrandt.com}
+    name: ${BREVO_FROM_NAME:HMBrandt Notification}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
