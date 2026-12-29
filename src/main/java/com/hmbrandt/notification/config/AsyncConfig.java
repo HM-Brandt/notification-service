@@ -32,7 +32,7 @@ public class AsyncConfig implements AsyncConfigurer {
         executor.setQueueCapacity(350);
 
         // Prefijo para identificar los hilos en los logs
-        executor.setThreadNamePrefix("EmailAsync-");
+        executor.setThreadNamePrefix("NotifAsync-");
 
         executor.initialize();
         return executor;
