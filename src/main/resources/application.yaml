@@ -13,6 +13,20 @@ brevo:
     email: ${BREVO_FROM_EMAIL:cramirez@hmbrandt.com}
     name: ${BREVO_FROM_NAME:HMBrandt Notification}
 
+whatsapp:
+  api:
+    url: ${WHATSAPP_API_URL:https://graph.facebook.com}
+    version: ${WHATSAPP_API_VERSION:v26.0}
+    phone-number-id: ${WHATSAPP_PHONE_NUMBER_ID:}
+    token: ${WHATSAPP_TOKEN:}
+  default-template:
+    name: ${WHATSAPP_TEMPLATE_NAME:notificacion_general}
+    language: ${WHATSAPP_TEMPLATE_LANG:es_MX}
+
+notification:
+  # Si se define, todas las rutas /api/** exigen el header X-Api-Key con este valor
+  api-key: ${NOTIFICATION_API_KEY:}
+
 management:
   endpoints:
     web:
